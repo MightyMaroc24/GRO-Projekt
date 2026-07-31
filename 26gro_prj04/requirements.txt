@@ -1,0 +1,6 @@
+sympy
+PyQt5
+mpl-tools
+pandas
+pyinstaller
+scipy
